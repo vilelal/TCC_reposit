@@ -1,6 +1,4 @@
-/* Painel do prestador: estrutura compartilhada (menu lateral, barra superior, tokens)
-   Usada por: Início, Relatório e Serviços. Estilos de cada página ficam em
-   inicio.css, relatorio.css e servico.css (carregar depois deste). */
+
 
 :root {
     --amber: #FDB441;
